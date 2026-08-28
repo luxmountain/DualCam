@@ -1,0 +1,25 @@
+name: DualCam
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  DualCam:
+    type: application
+    platform: iOS
+    sources:
+      - Sources/DualCam
+    info:
+      path: Generated/Info.plist
+      properties:
+        NSCameraUsageDescription: "DualCam cần quyền truy cập camera để quay video đồng thời từ camera trước và sau."
+        NSMicrophoneUsageDescription: "DualCam cần quyền truy cập micro để ghi âm khi quay video."
+        UILaunchScreen: {}
+        UIRequiredDeviceCapabilities:
+          - armv7
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.dualcam
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        IPHONEOS_DEPLOYMENT_TARGET: "16.0"
